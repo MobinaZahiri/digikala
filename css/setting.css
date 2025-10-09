@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.wrapper {
+  width: 100%;
+}
+@font-face {
+  font-family: vaziri;
+  src: url(../font/Vazir.eot), url(../font/Vazir.ttf), url(../font/Vazir.woff),
+    url(../font/Vazir.woff2);
+}
+@font-face {
+  font-family: vazirimumber;
+  src: url(../font/Vazir-Bold-FD-WOL.ttf);
+}
+:root {
+  --font-family: vaziri;
+  --number: vazirimumber;
+}
+.swiper-button-prev:after,
+.swiper-rtl .swiper-button-next:after {
+  font-size: 10px;
+  font-weight: bolder;
+  color: #6c6e72;
+}
+.swiper-button-next:after,
+.swiper-rtl .swiper-button-prev:after {
+  font-size: 10px;
+  font-weight: bolder;
+  color: #6c6e72;
+}
+.swiper-button-prev,
+.swiper-rtl .swiper-button-next {
+  width: 37px;
+  height: 37px;
+  background-color: white;
+  border-radius: 50px;
+  border: 1px solid lightgray;
+}
+.swiper-button-next,
+.swiper-rtl .swiper-button-prev {
+  width: 37px;
+  height: 37px;
+  background-color: white;
+  border-radius: 50px;
+  border: 1px solid lightgray;
+}
+.swiper-button-disabled {
+  opacity: 0 !important;
+}
+.swiper-horizontal > .swiper-pagination-bullets .swiper-pagination-bullet,
+.swiper-pagination-horizontal.swiper-pagination-bullets
+  .swiper-pagination-bullet {
+  width: 5px;
+  height: 5px;
+  transition: 400ms;
+}
+.swiper-pagination-bullet-active {
+  width: 16.3px !important;
+  height: 6px !important;
+  background-color: white !important;
+  border-radius: 5px !important;
+}
