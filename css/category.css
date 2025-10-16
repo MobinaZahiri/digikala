@@ -103,17 +103,18 @@
           }
           .more1-body {
             overflow: auto;
-            width: 100%;
-            height: 85%;
+            box-sizing: border-box;
+            height: 88%;
+
             .more1-body-1 {
-              width: 100%;
+              align-items: center;
               padding-right: 10px;
-              box-sizing: border-box;
+
               display: flex;
               flex-wrap: wrap;
               gap: 8px;
               .category-center-item {
-                width: 100px;
+                width: calc(90% / 6);
                 height: 132px;
                 img {
                   width: 52px;
@@ -132,6 +133,8 @@
 
             .more1-body-2 {
               width: 100%;
+              align-items: center;
+              flex-wrap: wrap;
               .more1-p {
                 width: 100%;
                 height: 27px;
@@ -146,173 +149,146 @@
                 }
               }
               .more1-items {
-                width: 100%;
+                height: 90%;
                 display: flex;
                 padding-right: 18px;
                 gap: 14px;
+                flex-wrap: wrap;
+                margin-top: 8px;
+                margin-bottom: 10px;
                 .more1-items-1 {
-                  width: 304px;
-                  height: 84px;
+                  width: 48%;
+                  height: 83px;
                   border-radius: 15px;
                   border: 1px solid lightgray;
                   display: flex;
                   cursor: pointer;
                   justify-content: space-between;
-                  margin-top: 10px;
-                  
-                  img {
-                    width: 52px;
-                    height: 52px;
-                    display: block;
-                    position: relative;
-                    bottom: 7px;
-                    right: 10px;
+
+                  .more-img {
+                    img {
+                      width: 52px;
+                      height: 52px;
+                      display: block;
+                      position: relative;
+                      bottom: 7px;
+                      right: 10px;
+                    }
                   }
-                  h1 {
-                    font-family: var(--font-family);
-                    font-size: 15px;
-                    color: #3f4064;
-                    position: relative;
-                    right: 23px;
-                    top: 18px;
-                    white-space: nowrap;
-                  }
-                  p {
-                    font-family: var(--font-family);
-                    font-size: 12px;
-                    color: #6a6d72;
-                    position: relative;
-                    top: 42px;
-                    left: 77px;
-                    text-align: right;
-                  }
-                  svg {
-                    position: relative;
-                    top: 17px;
-                    left: 13px;
+                  .more-text {
+                    width: 90%;
+                    margin-right: 22px;
+                    .more-text-main {
+                      align-items: center;
+                      display: flex;
+                      margin-top: 15px;
+                      h1 {
+                        font-family: var(--font-family);
+                        font-size: 15px;
+                        color: #3f4064;
+                        width: 86%;
+                        white-space: nowrap;
+                      }
+                    }
+                    .more-text-mini {
+                      p {
+                        font-family: var(--font-family);
+                        font-size: 12px;
+                        color: #6a6d72;
+
+                        text-align: right;
+                      }
+                    }
                   }
                 }
                 .more1-items-2 {
-                  width: 304px;
-                  height: 99px;
+                  width: 48%;
+                  height: 109px;
                   border-radius: 15px;
                   border: 1px solid lightgray;
                   display: flex;
                   cursor: pointer;
-                  margin-top: 10px;
-                  img {
-                    width: 52px;
-                    height: 52px;
-                    display: block;
-                    position: relative;
-                    bottom: 7px;
-                    right: 10px;
-                  }
-                  h1 {
-                    font-family: var(--font-family);
-                    font-size: 15px;
-                    color: #3f4064;
-                    position: relative;
-                    right: 25px;
-                    top: 20px;
-                    white-space: nowrap;
-                  }
-                  p {
-                    font-family: var(--font-family);
-                    font-size: 12px;
-                    color: #6a6d72;
-                    position: relative;
-                    top: 42px;
-                    left: 70px;
+                  justify-content: space-between;
 
-                    text-align: right;
+                  .more-img {
+                    img {
+                      width: 52px;
+                      height: 52px;
+                      display: block;
+                      position: relative;
+                      bottom: 7px;
+                      right: 10px;
+                    }
                   }
-                  svg {
-                    position: relative;
-                    top: 19px;
-                    left: 13px;
+                  .more-text {
+                    width: 90%;
+                    margin-right: 22px;
+                    .more-text-main {
+                      align-items: center;
+                      display: flex;
+                      margin-top: 15px;
+                      h1 {
+                        font-family: var(--font-family);
+                        font-size: 15px;
+                        color: #3f4064;
+                        width: 86%;
+                        white-space: nowrap;
+                      }
+                    }
+                    .more-text-mini {
+                      p {
+                        font-family: var(--font-family);
+                        font-size: 12px;
+                        color: #6a6d72;
+
+                        text-align: right;
+                      }
+                    }
                   }
                 }
                 .more1-items-3 {
-                  width: 304px;
-                  height: 99px;
+                  width: 48%;
+                  height: 135px;
                   border-radius: 15px;
                   border: 1px solid lightgray;
                   display: flex;
                   cursor: pointer;
-                  margin-top: 10px;
-                  img {
-                    width: 52px;
-                    height: 52px;
-                    display: block;
-                    position: relative;
-                    bottom: 7px;
-                    right: 10px;
-                  }
-                  h1 {
-                    font-family: var(--font-family);
-                    font-size: 15px;
-                    color: #3f4064;
-                    position: relative;
-                    right: 25px;
-                    top: 20px;
-                    white-space: nowrap;
-                  }
-                  p {
-                    font-family: var(--font-family);
-                    font-size: 12px;
-                    color: #6a6d72;
-                    position: relative;
-                    top: 42px;
-                    left: 85px;
+                  justify-content: space-between;
 
-                    text-align: right;
+                  .more-img {
+                    img {
+                      width: 52px;
+                      height: 52px;
+                      display: block;
+                      position: relative;
+                      bottom: 7px;
+                      right: 10px;
+                    }
                   }
-                  svg {
-                    position: relative;
-                    top: 19px;
-                    left: 13px;
-                  }
-                }
-                .more1-items-4 {
-                  width: 304px;
-                  height: 99px;
-                  border-radius: 15px;
-                  border: 1px solid lightgray;
-                  display: flex;
-                  cursor: pointer;
-                  margin-top: 10px;
-                  img {
-                    width: 52px;
-                    height: 52px;
-                    display: block;
-                    position: relative;
-                    bottom: 7px;
-                    right: 10px;
-                  }
-                  h1 {
-                    font-family: var(--font-family);
-                    font-size: 15px;
-                    color: #3f4064;
-                    position: relative;
-                    right: 25px;
-                    top: 20px;
-                    white-space: nowrap;
-                  }
-                  p {
-                    font-family: var(--font-family);
-                    font-size: 12px;
-                    color: #6a6d72;
-                    position: relative;
-                    top: 42px;
-                    left: 39px;
+                  .more-text {
+                    width: 90%;
+                    margin-right: 22px;
+                    .more-text-main {
+                      align-items: center;
+                      display: flex;
+                      margin-top: 15px;
+                      h1 {
+                        font-family: var(--font-family);
+                        font-size: 15px;
+                        color: #3f4064;
+                        width: 86%;
+                        white-space: nowrap;
+                      }
+                    }
+                    .more-text-mini {
+                      p {
+                        font-family: var(--font-family);
+                        font-size: 12px;
+                        color: #6a6d72;
 
-                    text-align: right;
-                  }
-                  svg {
-                    position: relative;
-                    top: 19px;
-                    left: 13px;
+                        text-align: right;
+                      }
+                    }
                   }
                 }
               }

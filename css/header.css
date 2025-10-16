@@ -163,7 +163,6 @@
             position: absolute;
             z-index: 3;
             transition: 300ms;
-
             border-radius: 0 0 0 7px;
             .submenu-right {
               width: 18%;
@@ -174,7 +173,6 @@
               .submenu-right-item {
                 width: 100%;
                 height: 48px;
-
                 .submenu-right-item-link {
                   text-decoration: none;
                   line-height: 45px;
@@ -193,9 +191,9 @@
                     margin-left: 9px;
                   }
                   &:hover {
-                    fill: #ef4056;
+                    fill: #e6123d;
                     background-color: #ffff;
-                    color: #ef4056;
+                    color: #e6123d;
                   }
                 }
                 .submenu-left-items {
@@ -241,7 +239,7 @@
                         margin: 10px 0;
                         span {
                           width: 1px;
-                          color: #ff002f;
+                          color: #e6123d;
                           margin: 0 10px;
                         }
                         h5 {
@@ -284,7 +282,7 @@
             }
           }
           &:hover .submenu {
-            height: 66vh;
+            height: 61vh;
           }
         }
       }
@@ -355,21 +353,22 @@
   }
   .city {
     width: 100%;
-    height: 100vh;
+    height: 100%;
     position: fixed;
     display: none;
     z-index: 2;
     top: 0;
     background-color: #2b2b2b66;
     .city-center {
-      width: 460px;
-      height: 515px;
+      width: 40%;
+      max-width: 460px;
+      height: 80vh;
       background-color: #ffffff;
       border-radius: 8px;
       box-sizing: border-box;
       position: absolute;
-      top: 80px;
-      left: calc(50% - (30% / 2));
+      left: calc(50% - 460px / 2);
+      top: calc(50% - 80vh / 2);
       border: 1px solid #f1f1f1;
       .city-header {
         width: 92%;
@@ -383,7 +382,7 @@
         }
       }
       .city-body {
-        height: 454px;
+        height: 88%;
         width: 100%;
         overflow: auto;
         .city-search {
@@ -545,6 +544,6 @@
 #close2 {
   display: none;
 }
-.active-submenu{
+.active-submenu {
   display: block !important;
 }

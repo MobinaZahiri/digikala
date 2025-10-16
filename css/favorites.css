@@ -17,10 +17,10 @@
       position: relative;
       margin-top: 22px;
       p {
-        font-size: 26px;
+        font-size: 21px;
         text-align: center;
-        font-family: var(--font_family);
-        word-spacing: 3px;
+        font-family: var(--font-family);
+        word-spacing: 1px;
       }
       span {
         font-family: var(--font-family);

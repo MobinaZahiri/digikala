@@ -1,11 +1,11 @@
 [for="super"] {
   width: 130px;
-  height: 52px;
+  height: 50px;
   background-color: #029a49;
   border-radius: 30px;
   position: fixed;
-  right: 89%;
-  top: 88%;
+  bottom: 25px;
+  left: 20px;
   z-index: 3;
   display: flex;
   justify-content: space-between;

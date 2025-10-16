@@ -1,18 +1,19 @@
 [for="suport"] {
+  position: fixed;
+  background-color: #ef4056;
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  background-color: #ef4056;
-  position: fixed;
+  right: 35px;
+  bottom: 25px;
   z-index: 2;
-  right: 2%;
-  top: 89%;
   display: flex;
+  justify-content: center;
+  align-items: center;
   cursor: pointer;
   svg {
     position: relative;
-    right: 12px;
-    top: 12px;
+    top: 3px;
   }
 }
 #suport,
@@ -28,7 +29,7 @@
   border: 1px solid #ef4056;
   position: fixed;
   right: 25px;
-  bottom: 66px;
+  bottom: 71px;
   overflow: hidden;
   z-index: 3;
   display: none;

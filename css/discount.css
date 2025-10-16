@@ -1,6 +1,6 @@
 .discounts {
   width: 100%;
-  height: 811px;
+  height: 813px;
   display: flex;
   justify-content: center;
   margin-top: 19px;
@@ -14,11 +14,11 @@
       justify-content: center;
       align-items: center;
       gap: 9px;
-      margin-top: 25px;
+      margin-top: 22px;
       p {
-        font-size: 26px;
+        font-size: 21px;
         text-align: center;
-        font-family: var(--font_family);
+        font-family: var(--font-family);
         word-spacing: 2px;
       }
     }

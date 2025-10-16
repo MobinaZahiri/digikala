@@ -14,9 +14,9 @@
       justify-content: center;
       align-items: center;
       p {
-        font-size: 26px;
+        font-size: 21px;
         text-align: center;
-        font-family: var(--font_family);
+        font-family: var(--font-family);
         padding-top: 31px;
         word-spacing: 4px;
       }
